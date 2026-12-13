@@ -80,6 +80,8 @@ focus:
       <img src="https://img.shields.io/badge/gRPC_%2F_MCP-244c5a?style=flat-square&logo=google&logoColor=white" alt="gRPC / MCP"/>
     </p>
     <p align="center">
+      <a href="https://sopo-front.vercel.app/"><strong>🌐 Live Demo</strong></a>
+      &nbsp;•&nbsp;
       <a href="https://github.com/ab622/core-projects/tree/master/sopo-api"><strong>↗ View Source</strong></a>
     </p>
   </td>
