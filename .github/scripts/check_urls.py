@@ -27,15 +27,20 @@ def check_remote(url: str) -> tuple[bool, str]:
         return True, f"SKIP [BOT-PROTECTED]: {url}"
 
     ctx = ssl.create_default_context()
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; ReadmeHealthCheck/1.0)"})
+    method = "HEAD" if url.startswith("https://github.com/") else "GET"
+    req = urllib.request.Request(
+        url,
+        method=method,
+        headers={"User-Agent": "Mozilla/5.0 (compatible; ReadmeHealthCheck/1.0)"},
+    )
     last_err = None
     for attempt in range(2):
         try:
             with urllib.request.urlopen(req, context=ctx, timeout=15) as res:
-                body = res.read(4096).decode("utf-8", errors="ignore").lower()
                 if res.status >= 400:
                     return False, f"FAIL [HTTP {res.status}]: {url}"
-                if "image/svg" in res.headers.get("Content-Type", "") and "shields.io" not in url:
+                if method == "GET" and "image/svg" in res.headers.get("Content-Type", "") and "shields.io" not in url:
+                    body = res.read(4096).decode("utf-8", errors="ignore").lower()
                     for marker in ERROR_MARKERS:
                         if marker in body:
                             return False, f"FAIL [ERROR SVG '{marker}']: {url}"
@@ -67,7 +72,7 @@ def main() -> int:
         if not ok:
             failures.append(msg)
 
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=6) as pool:
         for ok, msg in pool.map(check_remote, remote_urls):
             print(msg)
             if not ok:

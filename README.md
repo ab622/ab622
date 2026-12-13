@@ -34,23 +34,25 @@
 ```yaml
 # $ kubectl describe engineer abdelrahman-tony
 name: Abdelrahman Tony
-location: Egypt 🇪🇬 (Available for Remote & Relocation)
+location: Arish, Egypt 🇪🇬 (Available for Remote & Relocation)
 roles:
-  - Co-founder & Chief AI Officer @ SolidPoint.ai
-  - Technical Team Lead & Core Architect @ Sopo API Gateway
+  - IT Infrastructure & Systems Administrator @ Arish University
+  - Freelance Technical Instructor @ EYouth (DECI) & ITIDA
+  - Technical Team Lead & Core Architect @ Sopo (Service Orchestration Platform)
+  - Co-founder & Chief AI Officer @ SolidPoint.ai (2024 – 2026)
   - Freelance Web Developer
 education:
   degree: B.Sc. in Computer Science
-  university: Faculty of Computers & Information, Arish University
+  university: Faculty of Computers & Information, Arish University (2022 – 2026)
   gpa: 3.85 / 4.0 (Excellent ✨)
 focus:
   - High-Availability AWS & Multi-AZ Cloud Architectures
-  - Kubernetes / EKS / K3s & Terraform Infrastructure as Code
-  - Zero-Downtime CI/CD Pipelines & System Observability
-  - High-Performance Go Microservices & AI Workflow Automation
+  - Kubernetes (EKS / K3s) & Dual IaC (Terraform / CloudFormation)
+  - Zero-Downtime CI/CD Pipelines, Observability & Linux/Windows Systems Admin
+  - High-Performance Go Microservices, gRPC/HTTP2 & AI Workflow Automation (MCP / n8n)
 ```
 
-> *Cloud & DevOps Engineer and Computer Science graduate focused on resilient infrastructure, Infrastructure as Code (Terraform & CloudFormation), observability, and automated CI/CD pipelines — backed by a strong foundation in Go backend engineering and AI systems.*
+> *Cloud & DevOps Engineer, IT Infrastructure Administrator, and Computer Science graduate focused on infrastructure management, system observability, and automated CI/CD pipelines — backed by a strong foundation in AI and Go/Node.js backend engineering. Specializing in highly available cloud architectures, decoupled microservices, and CLI-driven operations.*
 
 ---
 
@@ -61,19 +63,21 @@ focus:
 <table>
 <tr>
   <td width="50%" valign="top">
-    <h3 align="center">⚡ <a href="https://github.com/ab622/core-projects/tree/master/sopo-api">Sopo — API Gateway Platform</a></h3>
+    <h3 align="center">⚡ <a href="https://github.com/ab622/core-projects/tree/master/sopo-api">Sopo — Service Orchestration Platform</a></h3>
     <p align="center">
-      Enterprise no-code API lifecycle automation platform built with a high-performance <strong>Golang</strong> gateway featuring Radix Tree routing, zero-downtime hot-reloads, gRPC pass-through, and AI-driven observability via MCP.
+      Led a <strong>team of 6 engineers</strong> to build an enterprise no-code API lifecycle automation platform (<strong>Top 10 — ITIDA-SECC DevOps Hackathon</strong>). High-performance <strong>Golang</strong> gateway using Radix Tree &amp; atomic pointers for zero-downtime hot-reloads, Hasura + PostgreSQL, Redis Pub/Sub sync, ClickHouse analytics, K3s HPA auto-scaling, AWS IAM MFA, gRPC/HTTP2, and MCP observability.
     </p>
     <p align="center">
-      <strong>Role:</strong> Technical Team Lead &amp; Core Architect
+      <strong>Role:</strong> Technical Team Lead &amp; Core Architect • <em>Graduation Project</em>
     </p>
     <p align="center">
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
       <img src="https://img.shields.io/badge/K3s-FFC61C?style=flat-square&logo=k3s&logoColor=black" alt="K3s"/>
       <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform"/>
+      <img src="https://img.shields.io/badge/Hasura-1EB4D4?style=flat-square&logo=hasura&logoColor=white" alt="Hasura"/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
       <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
-      <img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=google&logoColor=white" alt="gRPC"/>
+      <img src="https://img.shields.io/badge/gRPC_%2F_MCP-244c5a?style=flat-square&logo=google&logoColor=white" alt="gRPC / MCP"/>
     </p>
     <p align="center">
       <a href="https://github.com/ab622/core-projects/tree/master/sopo-api"><strong>↗ View Source</strong></a>
@@ -82,7 +86,7 @@ focus:
   <td width="50%" valign="top">
     <h3 align="center">☁️ <a href="https://github.com/ab622/aws-scalable-web-app-multi-az">AWS Multi-AZ 3-Tier Architecture</a></h3>
     <p align="center">
-      Production-grade Multi-AZ 3-Tier AWS web architecture engineered with <strong>Dual IaC (Terraform + CloudFormation)</strong>, featuring ALB, Auto Scaling, WAFv2, CloudFront OAC, RDS Multi-AZ, SSM &amp; CloudWatch monitoring.
+      Production-grade Multi-AZ 3-Tier AWS web architecture engineered with <strong>Dual IaC (Terraform + CloudFormation)</strong>, featuring Application Load Balancer, Auto Scaling Groups, WAFv2, CloudFront OAC, RDS Multi-AZ, AWS SSM Session Manager, and CloudWatch monitoring.
     </p>
     <p align="center">
       <strong>Role:</strong> Cloud &amp; DevOps Architect
@@ -92,6 +96,7 @@ focus:
       <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS"/>
       <img src="https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazonwebservices&logoColor=white" alt="CloudFormation"/>
       <img src="https://img.shields.io/badge/WAFv2_%26_ALB-FF9900?style=flat-square" alt="WAFv2 & ALB"/>
+      <img src="https://img.shields.io/badge/RDS_Multi--AZ-527FFF?style=flat-square" alt="RDS Multi-AZ"/>
     </p>
     <p align="center">
       <a href="https://github.com/ab622/aws-scalable-web-app-multi-az"><strong>↗ View IaC Repo</strong></a>
@@ -102,10 +107,10 @@ focus:
   <td width="50%" valign="top">
     <h3 align="center">🚀 <a href="https://github.com/ab622/depi-graduation-project">DEPI DevOps Canary Deployment</a></h3>
     <p align="center">
-      End-to-end DevOps platform with Terraform IaC provisioning VPC, EKS, ECR, IAM, ALB, and Security Groups, powered by automated GitHub Actions and Jenkins CI/CD pipelines across 5 microservices.
+      End-to-end DevOps architecture with Terraform IaC provisioning VPC, public/private subnets, EKS, ECR, IAM, ALB, and Security Groups — automated via GitHub Actions and Jenkins CI/CD pipelines across <strong>5 microservices</strong> with Ansible configuration management.
     </p>
     <p align="center">
-      <strong>Role:</strong> DevOps Engineer
+      <strong>Role:</strong> DevOps Engineer • <em>Oct 2025 – Dec 2025</em>
     </p>
     <p align="center">
       <img src="https://img.shields.io/badge/AWS_EKS-FF9900?style=flat-square&logo=amazoneks&logoColor=white" alt="AWS EKS"/>
@@ -119,19 +124,19 @@ focus:
     </p>
   </td>
   <td width="50%" valign="top">
-    <h3 align="center">🧠 RAGPlatform</h3>
+    <h3 align="center">🧠 RAGPlatform — Retrieval Augmented Generation</h3>
     <p align="center">
-      Retrieval Augmented Generation platform with multi-format document ingestion, two-stage semantic search (Bi-Encoder + Cross-Encoder), streaming AI chat across 3 LLM providers, and DDoS-protected AES-256 API keys.
+      Multi-format ingestion (PDF, text, JSON, URL, GitHub repos) with project-isolated vector collections, two-stage semantic search (<strong>Bi-Encoder + Cross-Encoder</strong> reranking), intelligent fallback for 100% uptime, <strong>AES-256-GCM</strong> encryption at rest, streaming chat across 3 LLM providers with citations, and DDoS-protected multi-tier API keys.
     </p>
     <p align="center">
-      <strong>Role:</strong> Full-Stack AI Developer
+      <strong>Role:</strong> Full-Stack AI Developer • <em>Mar 2026 – May 2026</em>
     </p>
     <p align="center">
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
       <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma"/>
       <img src="https://img.shields.io/badge/Qdrant-DC382D?style=flat-square" alt="Qdrant"/>
-      <img src="https://img.shields.io/badge/AES--256-333333?style=flat-square" alt="AES-256"/>
+      <img src="https://img.shields.io/badge/AES--256--GCM-333333?style=flat-square" alt="AES-256-GCM"/>
     </p>
   </td>
 </tr>
@@ -141,7 +146,7 @@ focus:
 ---
 
 <!-- Tech Stack Section -->
-## 🛠️ Core Tech Stack
+## 🛠️ Technical Skills
 
 <div align="center">
 
@@ -165,7 +170,7 @@ focus:
 
 <br/><br/>
 
-**🧠 AI & Specialty Cloud Tools**
+**🧠 AI / Data Science, Networking & Specialty Systems**
 <br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
@@ -174,11 +179,17 @@ focus:
 </picture>
 <br/><br/>
 <img src="https://img.shields.io/badge/Huawei_Cloud-FF0000?style=flat-square&logo=huawei&logoColor=white" alt="Huawei Cloud"/>
+<img src="https://img.shields.io/badge/Windows_Server_%26_AD-0078D6?style=flat-square" alt="Windows Server & AD"/>
+<img src="https://img.shields.io/badge/Huawei_%26_Aruba_VLANs-0F172A?style=flat-square" alt="Huawei & Aruba Networking"/>
 <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse"/>
-<img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=google&logoColor=white" alt="gRPC"/>
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
 <img src="https://img.shields.io/badge/Hasura-1EB4D4?style=flat-square&logo=hasura&logoColor=white" alt="Hasura"/>
+<img src="https://img.shields.io/badge/gRPC_%2F_HTTP2-244c5a?style=flat-square&logo=google&logoColor=white" alt="gRPC / HTTP2"/>
+<img src="https://img.shields.io/badge/MCP-6c63ff?style=flat-square" alt="Model Context Protocol"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
 <img src="https://img.shields.io/badge/Qdrant-DC382D?style=flat-square" alt="Qdrant"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/Pandas_%26_NumPy-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas & NumPy"/>
+<img src="https://img.shields.io/badge/WordPress_%26_SEO-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress & SEO"/>
 
 </div>
 
@@ -189,38 +200,52 @@ focus:
 
 <table>
 <tr>
-  <td width="110" align="center"><code>2024 – Now</code></td>
+  <td width="135" align="center"><code>01/2023 – Present</code></td>
+  <td>
+    <strong>🖥️ IT Infrastructure &amp; Systems Administrator</strong> — <em>Arish University</em><br/>
+    <sub>Windows Server (Active Directory, GPO) • Huawei &amp; Aruba Networks (Routers, Switches, VLANs) • IT Security &amp; Access Control • CCTV Network Infrastructure (IP Cameras, NVR/DVR) • University Portal Backend &amp; Cloud Services</sub>
+  </td>
+</tr>
+<tr>
+  <td width="135" align="center"><code>2024 – Present</code></td>
+  <td>
+    <strong>🎓 Freelance Technical Instructor</strong> — <em>EYouth (Digital Egypt Cubs Initiative — DECI) &amp; ITIDA</em><br/>
+    <sub>Project-based technical training &amp; mentorship via remote sessions and physical bootcamps in Arish • Taught ITIDA Computer Fundamentals in-person at Arish University (2024)</sub>
+  </td>
+</tr>
+<tr>
+  <td width="135" align="center"><code>01/2024 – 01/2026</code></td>
   <td>
     <strong>🤖 Co-founder &amp; Chief AI Officer</strong> — <a href="https://solidpoint.ai"><em>SolidPoint.ai</em></a><br/>
-    <sub>AI Strategy • R&amp;D Systems • API Integrations • Workflow Automation (n8n) • <strong>+30% operational efficiency</strong></sub>
+    <sub>Led AI strategy &amp; R&amp;D systems • Architected API integrations across 4 business pipelines • Workflow automation with n8n — <strong>+30% cross-functional efficiency</strong></sub>
   </td>
 </tr>
 <tr>
-  <td width="110" align="center"><code>2024</code></td>
+  <td width="135" align="center"><code>01/2024 – 06/2024</code></td>
   <td>
-    <strong>☁️ DevOps &amp; Backend Engineering Intern</strong> — <em>Ghaymah</em><br/>
-    <sub>AWS S3 • Docker • Linux • Microservices • API Design &amp; Integration • <strong>-60% deployment issues</strong></sub>
+    <strong>☁️ DevOps &amp; Backend Engineering Intern</strong> — <a href="https://ghaymah.systems/"><em>Ghaymah</em></a><br/>
+    <sub>Designed &amp; integrated 5+ scalable backend APIs • AWS S3 cloud deployments &amp; Docker containerization across 3 microservices — <strong>-60% Linux deployment issues</strong></sub>
   </td>
 </tr>
 <tr>
-  <td width="110" align="center"><code>2023 – Now</code></td>
+  <td width="135" align="center"><code>2023 – Present</code></td>
   <td>
     <strong>🌐 Freelance Web Developer</strong> — <em>Independent</em><br/>
-    <sub>Built 3 production websites • SEO Optimization • <strong>40% faster page loads</strong></sub>
+    <sub>Delivered 3 production business websites (<a href="https://lawyer-abdullah.com">lawyer-abdullah.com</a>, <a href="https://smwalinsaf.com">smwalinsaf.com</a>, <code>alfanalandalosy.com</code>) • WordPress, Elementor, SEO &amp; performance tuning — <strong>40% faster page loads</strong></sub>
   </td>
 </tr>
 </table>
 
 <details>
-<summary><strong>🎓 Specialized Trainings &amp; Intensive Bootcamps (2023 – 2025)</strong> — <em>Click to expand</em></summary>
+<summary><strong>📚 Specialized Trainings &amp; Intensive Programs (2023 – 2026)</strong> — <em>Click to expand</em></summary>
 <br/>
 
-| Year | Program | Organization | Highlights |
+| Period | Program | Organization | Highlights |
 |:---:|:---|:---|:---|
-| **2025** | **DevOps Engineer Training** | DEPI & MCIT | Docker, Jenkins, Ansible, Kubernetes, Terraform, Prometheus, Grafana, n8n, CI/CD |
-| **2025** | **Cloud Essentials Training** | NTI & ITIDA | 120-hour Cloud Computing Program • **Graduated with 96% Score** |
-| **2024** | **IBM Data Science Track** | DEPI & MCIT | Python, Data Analysis, Visualization, Machine Learning, SQL, Capstone |
-| **2023** | **Huawei AI Summer Training** | NTI | 120-hour AI, ML Implementation Techniques, Cybersecurity Fundamentals |
+| **07/2025 – 01/2026** | **DevOps Engineer Training** | [DEPI & MCIT](https://debi.gov.eg/) | Docker, Jenkins, Ansible, Kubernetes, Terraform, Prometheus, Grafana, n8n, CI/CD |
+| **09/2025 – 10/2025** | **Cloud Essentials Training** | [NTI & ITIDA](https://www.nti.sci.eg/) | 120-hour Cloud Computing Program • **Graduated with 96% Score** |
+| **04/2024 – 10/2024** | **IBM Data Science Track** | [DEPI & MCIT](https://debi.gov.eg/) | Python for Data Science, AI, Machine Learning, Data Visualization, Capstone |
+| **07/2023 – 08/2023** | **Huawei AI Training** | [NTI](https://www.nti.sci.eg/) | 120-hour intensive AI, Machine Learning implementation & professional development |
 
 </details>
 
@@ -231,17 +256,23 @@ focus:
 
 <div align="center">
 
-| Credential / Recognition | Issuer | Year |
-|:---|:---|:---:|
-| **HCCDA — Tech Essentials** (Huawei Cloud Developer Associate) | Huawei Cloud | 2025 |
-| **DevOps Engineer Program** | DEPI & MCIT | 2025 |
-| **Cloud Essentials Training** (Score: **96%**) | NTI & ITIDA | 2025 |
-| **IBM Data Science & AI Track** | DEPI Scholarship | 2024 |
-| **Huawei AI Training Program** (120 Hours) | NTI & ITIDA | 2023 |
-| 🏆 **7th Place — AI Week Hackathon** | Mansoura University | 2026 |
-| 🥈 **2nd Place — University Cultural Competition** | Arish University | 2024 |
+### 📜 Verified Certifications
 
-> *Selected to represent Arish University at the First Summit Week for Artificial Intelligence*
+| Certification | Issuer | Date | Credential |
+|:---|:---|:---:|:---:|
+| **HCCDA — Tech Essentials** (Huawei Cloud Developer Associate) | Huawei | 09/2025 | [View ↗](https://drive.google.com/file/d/1zkBl9G33GKIMsJpf5Lpbbwl5mD_TLEMg/view?usp=sharing) |
+| **DevOps Engineer Program** | DEPI & MCIT | 12/2025 | [View ↗](https://drive.google.com/file/d/1fzxdQQNzRKalzsEy2X1OaMBdcIOTGO1s/view?usp=sharing) |
+| **Cloud Essentials Training** (Score: **96%**) | NTI & ITIDA | 09/2025 | [View ↗](https://drive.google.com/file/d/19OXtj02oFYQEguv2J_wLqxT2tUcHkRUI/view?usp=sharing) |
+| **Data Science & AI Development Track** | DEPI & MCIT | 10/2024 | [View ↗](https://drive.google.com/file/d/1dCKTfYkwrrqqm41vNOMXHabYyXJRMzoC/view?usp=sharing) |
+| **Artificial Intelligence (AI) Training Program** (120 Hours) | NTI & ITIDA | 08/2023 | [View ↗](https://drive.google.com/file/d/1s0g3qFkMs28QO_YOt0lhatkfmlbByftL/view?usp=sharing) |
+
+### 🏅 Awards & Honors
+
+| | Award | Organization | Date |
+|:---:|:---|:---|:---:|
+| 🏆 | **Top 10 — ITIDA-SECC DevOps Hackathon** *(for **SOPO** — System Orchestration & Platform Operations)* | ITIDA-SECC | Aug 2026 |
+| 🏆 | **7th Place — AI Week Hackathon** *(Selected to represent Arish University at the First Summit Week for AI)* | Mansoura University | Jan 2026 |
+| 🥈 | **2nd Place — University Cultural Competition** | Arish University | Mar 2024 |
 
 </div>
 
