@@ -1,0 +1,17 @@
+<svg viewBox="0 0 900 84" width="900" height="84" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="waveDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#6c63ff"/>
+    </linearGradient>
+    <clipPath id="footClipDark">
+      <rect width="900" height="84" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClipDark)">
+    <path d="M0,42 C180,8 360,76 540,40 C700,10 810,56 900,32 L900,84 L0,84 Z" fill="url(#waveDark)" opacity="0.9"/>
+    <path d="M0,56 C220,26 420,84 660,48 C780,30 850,58 900,46 L900,84 L0,84 Z" fill="#6c63ff" opacity="0.35"/>
+    <text x="450" y="68" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" opacity="0.9">"The best way to predict the future is to build it." — Alan Kay</text>
+  </g>
+</svg>

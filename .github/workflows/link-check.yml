@@ -1,0 +1,31 @@
+name: README Link & Asset Health Check
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Runs every Monday at 06:00 UTC
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "assets/**"
+      - ".github/scripts/check_urls.py"
+      - ".github/workflows/link-check.yml"
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate README assets & URLs
+        run: python3 .github/scripts/check_urls.py

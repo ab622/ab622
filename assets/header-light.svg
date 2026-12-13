@@ -1,0 +1,71 @@
+<svg viewBox="0 0 900 220" width="900" height="220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abdelrahman Tony — Cloud and DevOps Engineer">
+  <defs>
+    <linearGradient id="bgGlowLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6c63ff" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentBarLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6c63ff"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <clipPath id="cardClipLight">
+      <rect width="900" height="220" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect width="900" height="220" fill="#ffffff"/>
+    <rect width="900" height="220" fill="url(#bgGlowLight)"/>
+
+    <!-- Subtle infrastructure grid -->
+    <g stroke="#eaeef2" stroke-width="1" opacity="0.9">
+      <line x1="600" y1="36" x2="600" y2="220"/>
+      <line x1="680" y1="36" x2="680" y2="220"/>
+      <line x1="760" y1="36" x2="760" y2="220"/>
+      <line x1="840" y1="36" x2="840" y2="220"/>
+      <line x1="560" y1="88" x2="900" y2="88"/>
+      <line x1="560" y1="148" x2="900" y2="148"/>
+    </g>
+
+    <!-- Terminal titlebar -->
+    <rect width="900" height="36" fill="#f6f8fa"/>
+    <line x1="0" y1="36" x2="900" y2="36" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="22" cy="18" r="5.5" fill="#ff5f56"/>
+    <circle cx="40" cy="18" r="5.5" fill="#ffbd2e"/>
+    <circle cx="58" cy="18" r="5.5" fill="#27c93f"/>
+    <text x="450" y="22" text-anchor="middle" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">abdelrahman@cloud-infra: ~/portfolio (main)</text>
+
+    <!-- Main Identity -->
+    <text x="34" y="72" fill="#5b21b6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">$ whoami --verbose</text>
+    <text x="34" y="114" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="800">Abdelrahman Tony</text>
+    <text x="34" y="144" fill="#5b21b6" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Cloud &amp; DevOps Engineer  •  Co-founder @ SolidPoint.ai</text>
+    <text x="34" y="174" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">&gt; "I don't just deploy containers — I architect the infrastructure that runs them."</text>
+
+    <!-- Mini Cluster Status Panel -->
+    <g transform="translate(612, 56)">
+      <rect x="0" y="0" width="256" height="136" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+      <text x="14" y="22" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">CLUSTER STATUS: HEALTHY</text>
+      <circle cx="236" cy="18" r="4.5" fill="#16a34a">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+
+      <rect x="14" y="36" width="108" height="38" rx="6" fill="#ffffff" stroke="#6c63ff" stroke-width="1.2"/>
+      <text x="68" y="59" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">AWS / K8s</text>
+
+      <rect x="134" y="36" width="108" height="38" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="1.2"/>
+      <text x="188" y="59" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Terraform IaC</text>
+
+      <rect x="14" y="84" width="108" height="38" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.2"/>
+      <text x="68" y="107" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">Go / gRPC</text>
+
+      <rect x="134" y="84" width="108" height="38" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1.2"/>
+      <text x="188" y="107" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">CI/CD + AI</text>
+    </g>
+
+    <!-- Bottom gradient accent -->
+    <rect x="0" y="215" width="900" height="5" fill="url(#accentBarLight)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+</svg>
